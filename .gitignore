@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+.venv/
+.venv313/
+venv/
+env/
+
+# IDE / tool caches
+.idea/
+.vscode/
+*.swp
+
+# Runtime data
+data/
+logs/
+exports/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Chrome profile
+chrome_profile/
