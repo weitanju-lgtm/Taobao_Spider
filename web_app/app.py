@@ -96,9 +96,8 @@ except Exception as e:
     with st.expander("查看错误详情"):
         st.code(traceback.format_exc())
 
-# ── 缓存商品总数到 session，避免每页重复查询 ──
-if "db_product_count" not in st.session_state:
-    st.session_state.db_product_count = _get_db_count()
+# ── 每次页面加载时重新查询商品总数，确保数据实时准确 ──
+st.session_state.db_product_count = _get_db_count()
 
 # ── 底部信息栏 ──
 st.markdown(f'''<div class="footer-info">
